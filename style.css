@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  background-image: url(bg.jpg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.calBody {
+  height: 550px;
+  width: 500px;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.calName {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 35px;
+  font-family: "Irish Grover", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+}
+
+.calDisp {
+  height: 80px;
+  width: 85%;
+  background-color: white;
+  font-size: 35px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  padding-right: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.calButtons {
+  height: 360px;
+  width: 85%;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.calButtonsRow {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.calBt {
+  height: 62px;
+  width: 105px;
+  border-radius: 20px;
+  font-size: 25px;
+  border: none;
+  box-shadow: 0 5px 0 0 #b30000; 
+
+  /* Animation Preparation */
+  position: relative; /* Needed for the 'top' shift */
+  transition: transform 0.1s ease-out, box-shadow 0.1s ease-out,
+    top 0.1s ease-out; /* Smooth transition */
+}
+
+.calBt:active,
+.calBt.pressed {
+  /* 1. Visually Squashes the Button */
+  transform: scale(0.98);
+
+  /* 2. Shifts the Button Down (Simulates Pressing Into the Surface) */
+  top: 3px;
+
+  /* 3. Removes/Reduces the Shadow to complete the 'pressed' look */
+  box-shadow: 0 2px 0 0 #00e84d; /* Smaller shadow */
+}
+
+.clearBt {
+  width: 220px;
+  border-radius: 29px;
+  font-size: 23px;
+}
+
+.deleteBt {
+  border-radius: 29px;
+  font-size: 23px;
+}
+
+.ro {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  font-size: 29px;
+  background-color: #ff8100;
+  color: white;
+}
+
+.rr0 {
+  width: 230px;
+  border-radius: 29px;
+  font-size: 23px;
+}
+
+.Copyright{
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* responsiveness */
+
+/* for mobile */
+@media (max-width: 450px) and (max-height: 880px) {
+  .calBody {
+    height: 550px;
+    width: 340px;
+  }
+  .calBt {
+    height: 62px;
+    width: 70px;
+    border-radius: 20px;
+    font-size: 25px;
+  }
+
+  .clearBt {
+    width: 140px;
+    border-radius: 29px;
+    font-size: 23px;
+  }
+
+  .deleteBt {
+    border-radius: 29px;
+    font-size: 23px;
+  }
+
+  .ro {
+    height: 60px;
+    width: 56px;
+    border-radius: 50%;
+    font-size: 29px;
+    background-color: #ff8100;
+    color: white;
+  }
+
+  .rr0 {
+    width: 145px;
+    border-radius: 29px;
+    font-size: 23px;
+  }
+}
